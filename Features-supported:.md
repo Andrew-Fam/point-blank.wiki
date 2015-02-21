@@ -7,3 +7,4 @@ Point Blank include supports for the following features down to IE8:
 * **Feature detection** using **Modernizer 2.8.3**
 * **Placeholder polyfill** using **jquery placeholder**
 * **Fine-tune Japanese type-setting** using in-house script
+* **Video lightbox** using **html5lightbox.js**
