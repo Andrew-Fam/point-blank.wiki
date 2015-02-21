@@ -9,3 +9,4 @@ Point Blank include supports for the following features down to IE8:
 * **Placeholder polyfill** using **jquery placeholder**
 * **Fine-tune Japanese type-setting** using in-house script
 * **Video lightbox** using **html5lightbox.js**
+* **Completely stylable select box** using selectboxit.js
